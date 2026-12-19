@@ -27,12 +27,12 @@ The 4 day sampling used to measure the muon lifetime.
 ## Running the Notebook
 
 ### In Google Colab
-1. Upload `Neutrino_Mass_Workspace_Amir_and_Ben.ipynb` to any open Google Colab window (the Colab environment already includes the required dependencies).
-2. Open the **Files** sidebar on the left and upload/copy the files under `neutrino-mass-data/OriginalMeasurements` directory into `/content/` (so it sits alongside the default `sample_data` directory).
-3. Run all cells (`Runtime > Run all`). The paths in the notebook are pre-configured for `/content/neutrino-mass-data/`.
+1. Upload `AmirAndBenMuonLifetime.ipynb` to any open Google Colab window (the Colab environment already includes the required dependencies).
+2. Open the **Files** sidebar on the left and upload/copy the files under `muon-lifetime-lab/MuonCalibrationData` and the file`26-12-09-09-40 TH 0.147 HV 11.820 Real Measurement.data` directory into `/content/` (so it sits alongside the default `sample_data` directory).
+3. Run all cells (`Runtime > Run all`). The paths in the notebook are pre-configured for the calibration folders and the real measurement file.
 
 ### Locally (VS Code)
 1. In your selected virtual environment, install the dependencies:
    ```bash
    pip install -r requirements.txt
-2. Update the data directory path at the top of Neutrino_Mass_Workspace_Amir_and_Ben.ipynb to point to your local neutrino-mass-data folder, then run all cells.
+2. Update the data directory path at the top of `AmirAndBenMuonLifetime.ipynb` to point to your local neutrino-mass-data folder, then run all cells.
