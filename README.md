@@ -7,7 +7,7 @@ This repository contains the raw experimental data and analysis code for the lab
 ### Analysis & Environment Files
 * **`AmirAndBenMuonLifetime.ipynb`**
   * **Description:** Main analysis notebook.
-  * **Inputs:** All `.DATA` measurement files located in `muon-lifetime-lab/MuonCalibrationData/`.
+  * **Inputs:** All `.data` measurement files located in `muon-lifetime-lab/MuonCalibrationData/`.
   * **Outputs:** Generates all Graphs used in the lab report and some more visual aids.
 * **`requirements.txt`**
   * **Description:** Lists the Python package dependencies required to run the analysis notebook locally.
