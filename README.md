@@ -35,4 +35,4 @@ The 4 day sampling used to measure the muon lifetime.
 1. In your selected virtual environment, install the dependencies:
    ```bash
    pip install -r requirements.txt
-2. Update the data directory path at the top of `AmirAndBenMuonLifetime.ipynb` to point to your local neutrino-mass-data folder, then run all cells.
+2. Update the paths that read the MuonCalibrationData directory and the single Real measurement file to point to your local copies.
